@@ -9,7 +9,7 @@ nguoi_tao: Claude (trích từ văn bản chương do người dùng cung cấp)
 # Kiến thức đau ngực (từ Bài 1 Tiếp cận bệnh nhân đau ngực)
 
 ## Quy ước
-- Cột "Trích nguyên văn" chép y nguyên từ sách, trong “ ”; nhiều trích dẫn đặt liền nhau, mỗi cái trong “ ”. Đã kiểm tra bằng tools/kiem_tra_kien_thuc.py.
+- Cột "Trích nguyên văn" chép y nguyên từ sách, trong “ ”; nhiều trích dẫn đặt liền nhau, mỗi cái trong “ ”. Trích dẫn được đối chiếu thủ công hoặc qua AI.
 - Mã nguyên nhân: `+` sách gợi ý/điển hình/giúp xác định; `-` sách nói hiếm/ít khi; `~` có thể gặp/không đặc hiệu/không loại trừ; "—" sách không nêu nguyên nhân cụ thể.
 - "[mã suy ra]" nghĩa là sách nói chung chung, mã cụ thể do người soạn gán: bạn cần duyệt.
 

@@ -74,7 +74,7 @@ TIM-MV, TIM-VAN, TIM-MNT, TIM-TBS, TIM-DMC, PHOI-TTP, PHOI-TKMP, PHOI-VP, PHOI-M
 - Mỗi nguyên nhân có một khối. Trong khối, mỗi dòng là một dấu hiệu với: Nguồn dữ kiện (BS bệnh sử, TC tiền căn, K khám/nghiệm pháp, CLS cận lâm sàng) và Loại.
 - Loại: **G** gợi ý, **C** chẩn đoán (sách nêu là biểu hiện điển hình/đặc trưng/tiêu chuẩn của bệnh), **L** loại trừ (sách dùng chữ "loại trừ"), **IN** ít nghĩ (sách nói hiếm/ít khi), **LY** lưu ý (có thể gặp, không đặc hiệu, không loại trừ hoàn toàn), **CPL** chưa phân loại.
 - Quy tắc xếp tự động ở bản này: dấu `+` của v1 thành G, trừ khi mục sách là mô tả bệnh cảnh điển hình (mục 6.x), có chữ "điển hình/đặc trưng", là cận lâm sàng hoặc là cột của Bảng 2, Bảng 3 thì thành C; `-` thành IN; `~` thành LY. Sách Bài 1 chưa có dòng nào dùng chữ "loại trừ" cho một nguyên nhân cụ thể nên chưa có L. Bạn hãy duyệt lại cột Loại.
-- Cột "Trích nguyên văn" chép y nguyên từ sách, trong “ ”. Đã kiểm tra bằng tools/kiem_tra_kien_thuc.py.
+- Cột "Trích nguyên văn" chép y nguyên từ sách, trong “ ”. Trích dẫn được đối chiếu thủ công hoặc qua AI.
 - Yếu tố nguy cơ chung (rối loạn lipid, đái tháo đường, tăng huyết áp, hút thuốc) không lập khối riêng ở đây, nằm trong các dòng TC của bệnh động mạch vành.
 
 ## Danh sách nguyên nhân (Bảng 1)

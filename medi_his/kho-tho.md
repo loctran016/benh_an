@@ -43,7 +43,7 @@ nguon: checklist gốc của người dùng; thẻ và mục E do Claude gắn t
 
 ## D. Nguyên nhân gây khó thở (mã CAUSES.md)
 TIM-ST, TIM-THA, TIM-MV, TIM-VAN, PHOI-COPD, PHOI-HEN, PHOI-LAO, PHOI-XO, PHOI-GKQ, PHOI-TTP, PHOI-TKMP, PHOI-DUONGTHO, PV, THAN-PHU, KHAC-THIEUMAU, CH-BEO, TH-GERD
-(Ghi chú: TIM-MV có thể gây CẢ đau ngực lẫn khó thở — xem skill benh-an-ma-tran-nguyen-nhan)
+(Ghi chú: TIM-MV có thể gây CẢ đau ngực lẫn khó thở.)
 
 ## E. Khám lâm sàng nên tìm (trạng thái: NHÁP — đối chiếu giáo trình)
 | Dấu hiệu / nghiệm pháp | (+) ủng hộ | (−) ít nghĩ |

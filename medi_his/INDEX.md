@@ -1,6 +1,6 @@
 # INDEX — Danh mục hồ sơ lâm sàng (medi_his)
 
-`medi_his/<tên>.md` gộp **Phần 1 — Tiếp cận lâm sàng** (từ `checklists/` cũ) và **Phần 2 — Kiến thức nguyên nhân** (từ `knowledge/` cũ) vào một file duy nhất cho mỗi triệu chứng. Thư mục này dùng để hỏi bệnh và suy luận hàng ngày; tài liệu gốc để trích dẫn nằm trong `knowledge/`.
+`medi_his/<tên>.md` gộp **Phần 1 — Tiếp cận lâm sàng** và **Phần 2 — Kiến thức nguyên nhân** vào một file duy nhất cho mỗi triệu chứng. Thư mục này dùng để hỏi bệnh và suy luận hàng ngày; tài liệu gốc để trích dẫn nằm trong `knowledge/`.
 
 | Triệu chứng / chủ đề | File | Nhóm nguyên nhân (theo checklist gốc) | Nguồn kiến thức | Trạng thái |
 |---|---|---|---|---|
