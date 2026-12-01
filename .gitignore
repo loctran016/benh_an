@@ -1,0 +1,15 @@
+# Hệ điều hành / Windows artifacts
+*:Zone.Identifier
+*.Zone.Identifier
+.DS_Store
+Thumbs.db
+
+# Python (nếu sau này có script cục bộ)
+__pycache__/
+*.py[cod]
+.venv/
+
+# Dữ liệu ca bệnh: có thể chứa thông tin bệnh nhân, không đưa lên git.
+# Bỏ 2 dòng dưới nếu repo là private và bạn muốn version hóa ca bệnh.
+cases/*
+!cases/_TEMPLATE.md
