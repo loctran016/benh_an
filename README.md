@@ -9,6 +9,19 @@ Repo độc lập cho quy trình **Biện luận bệnh án tương tác** bằn
 - cls-interpreter (doc-cls): Chuyên tra cứu cls/ để đối chiếu xét nghiệm và chẩn đoán hình ảnh với tiêu chuẩn bệnh.
 - kb-curator (cap-nhat-tri-thuc): Chuyên thêm thẻ bệnh vào diseases/, triệu chứng vào medi_his/ và xuất git diff chờ duyệt.
 
+```
+benh_an/
+├── AGENTS.md                  <-- Router (Bảng định tuyến)
+├── skills/
+│   ├── case-workup.md         <-- Logic hỏi bệnh & xuất Handoff YAML
+│   ├── cls-interpreter.md     <-- Logic đọc CLS (Đã nhúng sẵn công thức & checklist)
+│   └── kb-curator.md          <-- Logic sửa dữ liệu (Diff)
+├── cases/
+├── cls/                       <-- Data (Dữ liệu CLS)
+├── diseases/                  <-- Data (Thẻ bệnh)
+├── medi_his/                  <-- Data (Triệu chứng)
+└── knowledge/                 <-- Data (Nguồn lý thuyết)
+```
 
 ## 1. Yêu cầu
 - Đã cài DSH (DeepSeek Harness).
