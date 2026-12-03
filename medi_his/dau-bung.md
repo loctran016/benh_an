@@ -8,59 +8,85 @@ nguon_kien_thuc: Bài "Tiếp cận bệnh nhân tổng hợp ngoại khoa" (Ph�
 trang_thai: NHAP
 ---
 
-# Đau bụng
+# Tiếp cận ĐAU BỤNG CẤP
 
-## PHẦN 1: TIẾP CẬN LÂM SÀNG
+> Checklist chỉ chứa **câu hỏi đặc thù của đau bụng** và **đường dẫn tới module**.
+> Câu hỏi dùng chung nằm trong `_modules/` — xem `_modules/_HUONG_DAN.md`.
+> Nguồn: `knowledge/van-de/dau-bung-cap.md`.
 
-## A. Bệnh sử — tính chất đau
+## A. Bệnh sử — Hỏi đầy đủ tính chất đau
 
-| ID | Nội dung cần hỏi | Gộp với | Nếu CÓ → ủng hộ | Nếu KHÔNG → ít nghĩ |
-| --- | --- | --- | --- | --- |
-| DB-01 | Thời gian đau: bao lâu? Cấp (< 7 ngày) hay mạn (vài tháng, vài năm)? Đã điều trị trước đó hay uống thuốc chưa? | — | — | — |
-| DB-02 | Khởi phát: đột ngột hay từ từ? Lúc đau đang làm gì? Trước đó có ăn uống (ăn mỡ, tiệc lớn, tiệc rượu, ăn no) hay chấn thương không? | DN-01 | — | — |
-| DB-03 | Thời gian từ sau ăn/chấn thương đến khi đau | — | — | — |
-| DB-04 | Vị trí đau hiện tại; chỉ một ngón tay chỗ đau nhất; ban đầu đau ở đâu (đặc biệt trong đau hố chậu phải) | — | — | — |
-| DB-05 | Tính chất đau: nhói, âm ỉ, siết chặt đè ép, nóng rát? | — | — | — |
-| DB-06 | Đau liên tục hay từng cơn? Nếu từng cơn: mỗi cơn kéo dài bao lâu? Bao lâu lặp lại? Giữa các cơn có đau không? | — | — | — |
-| DB-07 | Mức độ đau: ít, trung bình, nhiều? Diễn tiến tăng dần theo thời gian hay lúc tăng lúc giảm? | — | — | — |
-| DB-08 | Hướng lan | — | — | — |
-| DB-09 | Yếu tố tăng đau (ăn, ho, vận động) và yếu tố giảm đau (ăn, thay đổi tư thế, đi cầu) | DN-06 | — | — |
+| ID | Câu hỏi (nguồn: mục "Hỏi bệnh") |
+|---|---|
+| DB-A01 | Đau ở đâu? Đau quặn cơn hay liên tục? |
+| DB-A02 | Khởi phát lúc nào và thế nào (đột ngột hay từ từ)? |
+| DB-A03 | Mức độ đau ra sao? Đau có lan đi đâu không? |
+| DB-A04 | Yếu tố làm tăng hoặc giảm đau (ăn uống, thuốc kháng acid, đi cầu, vận động)? |
+| DB-A05 | Tính chất đau có thay đổi theo thời gian không? Đã từng đau tương tự trước đây chưa? |
+| DB-A06 | Triệu chứng đi kèm → **mục B** (gọi module) |
+| DB-A07 | Tiền căn bệnh nội khoa, ngoại khoa + thuốc dùng thường xuyên → **mục C** (gọi module) |
+| DB-A08 | Tiền sử sản phụ khoa ở nữ (chu kỳ, trễ kinh, tránh thai) → **mục F** |
 
-## B. Triệu chứng kèm theo
+## B. Triệu chứng kèm theo — Quy trình 2 bước
 
-| ID | Nội dung cần hỏi | Gộp với | Nếu CÓ → ủng hộ | Nếu KHÔNG → ít nghĩ |
-| --- | --- | --- | --- | --- |
-| DB-10 | Ợ hơi, ợ chua, ợ nóng? Bao lâu? | — | — | — |
-| DB-11 | Buồn nôn/nôn? Bao lâu? Trước nôn có buồn nôn? Số lần/ngày? Lượng mỗi lần? Nôn ra gì? Sau nôn có đỡ đau? | — | — | — |
-| DB-12 | Đầy bụng/khó tiêu? Trướng bụng? Bao lâu? Trướng đều/lệch? Liên tục/tăng giảm? Đi cầu/xì hơi có giảm? | — | — | — |
-| DB-13 | Sờ thấy khối phồng ở bụng? Phát hiện khi nào? Vị trí? Thay đổi kích thước? Ấn đau? | — | — | — |
-| DB-14 | Đi cầu: mỗi ngày mấy lần? Màu phân? Đóng khuôn/lỏng/sệt/nhỏ dẹt? | — | — | — |
-| DB-15 | Đi tiểu: gắt buốt, lắt nhắt? Màu nước tiểu? (Nữ: huyết trắng, chảy máu bất thường? Kinh nguyệt đều?) | — | — | — |
-| DB-16 | Sốt? Bao lâu? Liên tục/từng cơn? Đo nhiệt độ? Lạnh run/vã mồ hôi? Uống hạ sốt? | — | — | — |
-| DB-17 | Sụt cân? Bao nhiêu kg? Trong bao lâu? Cân nặng hiện tại? Chán ăn? Bao lâu? | — | — | — |
-| DB-18 | Vàng da? Bao lâu? Đột ngột/từ từ? Vàng mắt? Liên tục/theo đợt? Mức độ? Tăng dần? Ngứa? | — | — | — |
-| DB-19 | Triệu chứng khác (chóng mặt, mệt mỏi…) | — | — | — |
+### B0. LUÔN gọi → `_modules/trieu-chung-kem-theo/toan-than.md` (U, Sốt)
 
-## C. Tiền căn
+### B1. Xác định vị trí đau chính
 
-| ID | Nội dung cần hỏi | Gộp với | Nếu CÓ → ủng hộ | Nếu KHÔNG → ít nghĩ |
-| --- | --- | --- | --- | --- |
-| DB-20 | Đã từng đau bụng như vậy trước đây chưa? | — | — | — |
-| DB-21 | Tăng huyết áp? Bao lâu? Điều trị? Đáp ứng? | — | — | — |
-| DB-22 | Tiểu đường/rối loạn đường huyết? Bao lâu? Điều trị? Đáp ứng? | — | — | — |
-| DB-23 | Lao? | — | — | — |
-| DB-24 | Ung thư (đã được chẩn đoán)? | — | — | — |
-| DB-25 | Bệnh tiêu hóa: viêm loét dạ dày, trào ngược dạ dày thực quản, viêm ruột, polyp đại tràng? | — | — | — |
-| DB-26 | Bệnh gan mật: viêm gan B, C, sỏi túi mật? | — | — | — |
-| DB-27 | Bệnh khác phải dùng thuốc? | — | — | — |
-| DB-28 | Nữ: kinh nguyệt dạo này? PARA? Bệnh sản phụ khoa? | — | — | — |
-| DB-30 | Đã từng mổ chưa? | — | — | — |
-| DB-31 | Dị ứng thức ăn/thuốc? | — | — | — |
-| DB-32 | Thuốc đang dùng? | — | — | — |
-| DB-33 | Hút thuốc lá? | — | — | — |
-| DB-34 | Rượu bia? | — | — | — |
-| DB-35 | Ăn uống như thế nào? | — | — | — |
-| DB-40 | Gia đình: tăng huyết áp, tiểu đường, viêm gan siêu vi B/C, HP, ung thư? | — | — | — |
+Hạ sườn phải | Thượng vị | Hạ sườn trái | Hông lưng | Quanh rốn | Hố chậu phải | Hố chậu trái & hạ vị | Lan toả
+
+### B2. Gọi module theo vị trí
+
+| Vị trí đau | Module cần gọi | Lý do |
+|---|---|---|
+| Hạ sườn phải | `tieu-hoa-tren.md` + `tim-mach.md` + `ho-hap.md` | Gan–mật; loại trừ NMCT thành dưới; loại trừ viêm phổi |
+| Thượng vị | `tieu-hoa-tren.md` + `tim-mach.md` | Dạ dày–tá tràng, tụy; NMCT |
+| Hạ sườn trái | `tieu-hoa-tren.md` + `tim-mach.md` | Lách; NMCT |
+| Hông lưng | `tiet-nieu.md` | Thận–niệu quản |
+| Quanh rốn | `tieu-hoa-tren.md` + `tieu-hoa-duoi.md` + `tim-mach.md` | Tắc mạch mạc treo, tắc ruột |
+| Hố chậu phải | `tieu-hoa-tren.md` + `tieu-hoa-duoi.md` | Ruột thừa, hồi manh tràng |
+| Hố chậu trái & hạ vị | `tieu-hoa-duoi.md` | Sigma, đại tràng |
+| Lan toả | `toan-than.md` + tất cả | Viêm phúc mạc, mạch máu |
+
+*(Sản phụ khoa chưa có module → `<!-- BỔ SUNG: module phu-khoa -->`)*
+
+## C. Tiền căn — Gọi module
+
+### C1. BẮT BUỘC → `_modules/tien-can/bat-buoc.md`
+### C2. Hệ cơ quan → `_modules/tien-can/tim-mach.md`, `_modules/tien-can/tieu-hoa.md`, `_modules/tien-can/noi-tiet.md`
+### C3. U/tự miễn → `_modules/tien-can/ung-thu.md`, `_modules/tien-can/tu-mien.md`
+
+## D. Dấu hiệu nguy hiểm (red flags)
+
+Cần chuyển ngay bệnh nhân tới phòng cấp cứu/hồi sức nếu có các biểu hiện đe dọa tính mạng sau:
+
+- **Sinh hiệu không ổn định** (mạch nhanh nhỏ, huyết áp tụt, thở nhanh...).
+- **Dấu hiệu viêm phúc mạc rõ trên lâm sàng** (đề kháng thành bụng, co cứng thành bụng, cảm ứng phúc mạc).
+- **Nghi ngờ các bệnh lý nguy hiểm:** Tắc ruột, thủng tạng rỗng, tắc mạch mạc treo, thai ngoài tử cung vỡ, nhồi máu cơ tim...
+
+⚠️ Cẩn trọng ở người lớn tuổi và bệnh nhân suy giảm miễn dịch (đái tháo đường, suy thận mạn, dùng corticoid/ức chế miễn dịch) vì triệu chứng viêm phúc mạc thường mờ nhạt. Mọi bệnh nhân nghi ngờ bụng ngoại khoa phải **nhịn ăn uống hoàn toàn**.
+
+## E. Phân loại xử trí
+
+- **Bụng ngoại khoa:** Hội chẩn ngay với bác sĩ chuyên khoa Ngoại.
+- **Bệnh nhân cần hồi sức hoặc giảm đau đường tiêm:** Chăm sóc, theo dõi tại nơi có đầy đủ phương tiện hồi sức, xét nghiệm và chẩn đoán hình ảnh.
+- **Bệnh nhân ít khẩn cấp:** Gửi đến bác sĩ chuyên khoa sau khi đã hỏi bệnh sử chi tiết, thăm khám và xử trí ban đầu.
+
+## F. Đặc thù riêng của đau bụng
+
+Chỉ câu hỏi đặc thù CHƯA có trong module:
+
+| ID | Câu hỏi | Nếu CÓ → ủng hộ |
+|---|---|---|
+| DB-F01 | Vàng da, nước tiểu sẫm, phân bạc màu? | TH-VDM, TH-TUIMAT |
+| DB-F02 | Đang dùng Aspirin / NSAID / corticoid / thuốc chống đông? | — |
+| DB-F03 | Khối phồng vùng bẹn/bìu đau, không đẩy lên được? | [NGOÀI DANH SÁCH] (thoát vị nghẹt) |
+| DB-F04 | Nữ độ tuổi sinh sản: trễ kinh, ra máu âm đạo bất thường? | SAN-TNTC |
+| DB-F05 | Rượu bia, mới làm ERCP (nguy cơ viêm tụy)? | TH-TUY |
+
+<!-- BỔ SUNG: module phu-khoa (thai ngoài tử cung, viêm/xoắn phần phụ) -->
+
+> Ghi chú tái cấu trúc (2026-12): PHẦN 2 dưới đây giữ nguyên nội dung tri thức; cột "Mục checklist" còn tham chiếu các ID `DB-xx` của **bản trước khi tách module** (xem git history).
 
 ## PHẦN 2: KIẾN THỨC NGUYÊN NHÂN
 

@@ -6,7 +6,16 @@
 |---|---|---|---|---|
 | Đau ngực | dau-nguc.md | tim mạch – RL lipid; hô hấp; tiêu hoá; đái tháo đường | Bài 1. Tiếp cận bệnh nhân đau ngực | NHAP |
 | Khó thở | kho-tho.md | tim mạch – RL lipid; hô hấp; phù – thận; đái tháo đường | (chưa có) | NHAP |
-| Đau bụng | dau-bung.md | tiêu hoá – gan mật tụy; ruột; ngoài ổ bụng (tim, phổi, thận, phụ khoa); chuyển hoá; mạch máu; thành bụng | Bài "Tiếp cận bệnh nhân tổng hợp ngoại khoa" (Phùng Gia Bảo) | NHAP |
+| Đau bụng | dau-bung.md | tiêu hoá – gan mật tụy; ruột; ngoài ổ bụng (tim, phổi, thận, phụ khoa); chuyển hoá; mạch máu; thành bụng | Bài "Tiếp cận bệnh nhân tổng hợp ngoại khoa" (Phùng Gia Bảo); `knowledge/van-de/dau-bung-cap.md` | NHAP |
+
+## Modules (câu hỏi dùng chung)
+
+| Nhóm | Index | Dùng cho |
+|---|---|---|
+| Triệu chứng kèm theo | [_modules/trieu-chung-kem-theo/_INDEX.md](_modules/trieu-chung-kem-theo/_INDEX.md) | đau bụng, đau ngực, khó thở, vàng da... |
+| Tiền căn | [_modules/tien-can/_INDEX.md](_modules/tien-can/_INDEX.md) | mọi checklist (bắt buộc: ĐTĐ, THA) |
+
+Quy ước gọi module: `_modules/_HUONG_DAN.md`. `toan-than.md` gọi trước mọi vị trí.
 
 Bảng mã nguyên nhân: `CAUSES.md`. Mẫu để thêm triệu chứng mới: `_TEMPLATE.md`.
 Văn bản gốc của từng bài nằm trong `knowledge/<khoa>/`; xem `knowledge/README.md` để điều hướng.
