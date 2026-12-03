@@ -1,6 +1,14 @@
-# Bộ hồ sơ bệnh án (benh_an)
+# Clinical Harness
+
+
+Đọc, phân tích và biện luận bệnh án (benh_an)
 
 Repo độc lập cho quy trình **Biện luận bệnh án tương tác** bằng DSH agent. Không cần Python, API key hay code ngoài repo: toàn bộ tri thức, mẫu và trạng thái ca nằm trong repo này.
+
+- case-workup (bien-luan-ca): Chạy luồng 5 bước hỏi bệnh, lập mục CẦN HỎI THÊM và xuất toàn bộ file cases/<mã-ca>.md.
+- cls-interpreter (doc-cls): Chuyên tra cứu cls/ để đối chiếu xét nghiệm và chẩn đoán hình ảnh với tiêu chuẩn bệnh.
+- kb-curator (cap-nhat-tri-thuc): Chuyên thêm thẻ bệnh vào diseases/, triệu chứng vào medi_his/ và xuất git diff chờ duyệt.
+
 
 ## 1. Yêu cầu
 - Đã cài DSH (DeepSeek Harness).
